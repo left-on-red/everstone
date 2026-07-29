@@ -1,0 +1,3 @@
+[submodule "src/lib/hibyte"]
+	path = src/lib/hibyte
+	url = https://github.com/left-on-red/hibyte

@@ -1,0 +1,23 @@
+{
+	"name": "everstone",
+	"version": "0.0.0",
+	"description": "",
+	"scripts": {
+		"codegen": "tsx ./scripts/codegen.ts",
+		"rom": "tsx ./scripts/rom.ts"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"packageManager": "pnpm@10.17.1",
+	"devDependencies": {
+		"@types/node": "^25.5.0",
+		"@types/pngjs": "^6.0.5",
+		"csv": "^6.5.0",
+		"node-fetch": "^3.3.2",
+		"tsx": "^4.21.0"
+	},
+	"dependencies": {
+		"pngjs": "^7.0.0"
+	}
+}
